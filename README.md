@@ -15,7 +15,7 @@ Apenas usuários cadastrados podem acessar o sistema. Caso não possua uma conta
 ---
 
 ### 📊 Dashboard e Listagem de Produtos  
-Após o login, o usuário tem acesso ao **Dashboard**, onde pode visualizar os produtos cadastrados, fazer buscas e aplicar filtros por categorias.  
+Após o login, o usuário tem acesso ao **Dashboard**, onde pode visualizar os produtos cadastrados, fazer buscas pela barra de busca .  
 
 ![Dashboard com Produtos](./02.png)
 
@@ -25,42 +25,81 @@ Também é possível buscar produtos específicos:
 
 ---
 
-### ➕ Cadastrar Produto  
-Permite inserir novos produtos no estoque preenchendo os campos de nome, descrição, preço, quantidade e categoria.
+## 🛒 Produtos
 
-*(inserir print do cadastro aqui → `04.png`)*
+### ➕ Cadastrar Produto  
+ no  **Dashboard**  Permite inserir novos produtos no estoque preenchendo os campos de nome, descrição, preço, quantidade e categoria.
+
+![Cadastro de Produto](./05.png)
 
 ---
 
 ### ✏️ Editar Produto  
 O usuário pode alterar informações de um produto já cadastrado.
 
-*(inserir print da tela de edição aqui → `05.png`)*
+![Editar Produto](./06.png)
 
 ---
 
 ### ❌ Excluir Produto  
 Caso o produto não seja mais necessário, pode ser removido do estoque.
 
-*(inserir print da tela/exclusão aqui → `06.png`)*
+![Excluir Produto](./07.png)
 
 ---
 
-### 🔄 Movimentações de Estoque (Entradas e Saídas)  
+## 🗂️ Categorias
+
+###  Categoria  
+Permite organizar os produtos em categorias como *Frutas*, *Legumes*, *Bebidas*,  com isso facilita e organiza os produto do estoque além de poder gerar um PDF de cada categoria.  
+
+![Excluir Produto](./04.png)
+
+---
+
+## 🔄 Movimentações de Estoque (Entradas e Saídas)  
+
 Registro detalhado das movimentações do estoque.  
-- Cadastrar entradas e saídas  
-- Editar movimentações registradas  
-- Excluir movimentações indesejadas  
-- Baixar relatórios em PDF das movimentações  
+- **Cadastrar** entradas e saídas  
+- **Editar** movimentações registradas  
+- **Excluir** movimentações indesejadas  
+- **Baixar relatórios em PDF** das movimentações
 
-*(print da tela de movimentações aqui → `07.png`)*
+- ![Tela de Movimentações](./08.png)
+
+  ### ➕ Cadastrar Movimentções  
+Permite cadastrar as movimentações que entra e sai do estoque.  
+
+![Excluir Produto](./09.png)
 
 ---
 
-### 📑 Relatórios em PDF  
-É possível gerar relatórios em **PDF** das categorias e das movimentações, para impressão e conferência no estoque.  
+### ✏️ Editar Movimentações  
+As Movimentações podem ser renomeadas ou ajustadas conforme necessidade.  
 
-*(print do PDF gerado → `08.png`)*
+![Excluir Produto](./10.png)
+
+---
+
+### ❌ Excluir Movimentações  
+Caso não seja mais utilizada, os dados da movimentação pode ser removida.  
+
+![Excluir Produto](./11.png)
+
+
+
+---
+
+## 📑 Relatórios em PDF  
+É possível gerar relatórios em **PDF** das **categorias** e das **movimentações**, para impressão e conferência no estoque.  
+
+## 🗂️ Categorias
+
+![Relatório em PDF](./12.png)
+
+## 🔄 Movimentações de Estoque
+
+![Relatório em PDF](./13.png)
 
 ---
 
@@ -74,5 +113,11 @@ Registro detalhado das movimentações do estoque.
 - **Bootstrap** – Layout responsivo e moderno  
 
 ---
+
+## ⚙️ Como Executar o Projeto
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/sistema_estoque.git
 
 
