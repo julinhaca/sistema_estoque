@@ -103,7 +103,7 @@ Caso não seja mais utilizada, os dados da movimentação pode ser removida.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Linguagens Usadas
 
 - **PHP** – Back-end  
 - **MySQL** – Banco de Dados  
@@ -111,13 +111,8 @@ Caso não seja mais utilizada, os dados da movimentação pode ser removida.
 - **CSS3** – Estilo  
 - **JavaScript** – Interatividade  
 - **Bootstrap** – Layout responsivo e moderno  
+- **Dompdf** – Geração de relatórios em PDF  
 
 ---
-
-## ⚙️ Como Executar o Projeto
-
-1. Clone este repositório:
-   ```bash
-   git clone https://github.com/seu-usuario/sistema_estoque.git
 
 
