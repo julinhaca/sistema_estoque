@@ -1,0 +1,98 @@
+/* Fundo suave */
+body {
+    background: linear-gradient(135deg, #eef7ff, #ffffff);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #343a40;
+    min-height: 100vh;
+}
+
+/* Título */
+h1 {
+    font-weight: 700;
+    color: #212529;
+}
+
+/* Container principal */
+.container {
+    max-width: 1100px;
+}
+
+/* Botões */
+.btn-custom {
+    border-radius: 30px;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-custom:hover {
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background: linear-gradient(90deg, #28a745, #20c997);
+    border: none;
+}
+
+.btn-success:hover {
+    background: linear-gradient(90deg, #218838, #17a589);
+}
+
+.btn-outline-secondary {
+    border: 2px solid #6c757d;
+    font-weight: 600;
+}
+
+/* Card da tabela */
+.table-responsive {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+}
+
+/* Tabela */
+.table {
+    margin: 0;
+}
+
+.table thead {
+    background: linear-gradient(90deg, #4facfe, #00c6ff);
+    color: #fff;
+    font-size: 1rem;
+}
+
+.table th {
+    border: none;
+    padding: 14px;
+    text-align: center;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 12px;
+}
+
+/* Efeito hover */
+.table tbody tr {
+    transition: background-color 0.2s;
+}
+.table tbody tr:hover {
+    background-color: #f1f9ff;
+}
+
+/* Badges */
+.badge {
+    font-size: 0.9rem;
+    padding: 0.6em 1em;
+    border-radius: 30px;
+}
+
+.badge.bg-primary {
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+}
+
+.badge.bg-danger {
+    background: linear-gradient(90deg, #dc3545, #ff6b6b);
+}

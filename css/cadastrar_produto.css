@@ -1,0 +1,82 @@
+/* Fundo da página (azul bebê) */
+body {
+    background: linear-gradient(135deg, #cfe9ff, #e6f3ff);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Container centralizado */
+.container {
+    min-height: calc(100vh - 4rem);
+}
+
+/* Card mais moderno */
+.card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* Cabeçalho com gradiente */
+.card-header {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Inputs e selects */
+.form-control, 
+.form-select, 
+textarea {
+    border-radius: 10px;
+    border: 1px solid #ced4da;
+    padding: 12px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Foco nos inputs */
+.form-control:focus, 
+.form-select:focus, 
+textarea:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 6px rgba(79, 172, 254, 0.5);
+}
+
+/* Botão Salvar (verde mais suave e moderno) */
+.btn-success {
+    background: linear-gradient(90deg, #28a745, #20c997);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+.btn-success:hover {
+    background: linear-gradient(90deg, #218838, #17a589);
+    transform: translateY(-2px);
+}
+.btn-success:active {
+    transform: scale(0.97);
+}
+
+/* Botão Voltar (cinza elegante) */
+.btn-secondary {
+    background: linear-gradient(90deg, #6c757d, #868e96);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+.btn-secondary:hover {
+    background: linear-gradient(90deg, #5a6268, #6c757d);
+    transform: translateY(-2px);
+}
+.btn-secondary:active {
+    transform: scale(0.97);
+}
